@@ -24,16 +24,16 @@ Prva registracia bude do systemu Trello, pri ktorom si vytvoris prvu "karticku" 
 **Ulohy:**  
 1. [Stiahut a nainstalovat](https://git-scm.com/downloads) - musi byt ovladatelny z konzoly, volitelne su lubovolne graficke rozhrania. V tejto distribucii je automaticky pribaleny Git GUI. Instalacia sa pyta na dost vela otazok, ale asi tam nie je nic dolezite, co by bolo potrebne zmenit.  
 2. Kazdy by mal ovladat zaklady, teda ako vytvorit lokalny repozitar (git init), namapovat vzdialeny repozitar (git remote add), stiahnut vzdialeny repozitar (git pull) alternativa: (git fetch + git reset --hard), pridat subory medzi pripravene na commit (git add), spravit novy commit (git commit -m) a odoslat nove commity na server (git push).  
-3. Tieto prikazy nie je nutne ovladat naspamat, kedze pomocou Git GUI staci klikat: klik pravym tlacidlom mysi do Git repozitara vo Windows Prieskumnikovi, Git GUI; vlavo hore su subory, ktore Git nesleduje, vlavo dole subory, ktore su pridane na commit.  
+3. Tieto prikazy nie je nutne ovladat naspamat, kedze pomocou Git GUI staci klikat: najprv klikni pravym tlacidlom mysi do existujuceho Git repozitara vo Windows Prieskumnikovi a zvol Git GUI; vlavo hore su subory, ktore Git este nesleduje; vlavo dole subory, ktore su pripravene na commit.  
 * Tlacidlo Rescan obnovi zoznam suborov (potrebny po kazdej zmene na disku).
 * Tlacidlo Stage Changed vsetky nesledovane subory pripravi na commit.
 * Tlacidlo Commit spravi novy commit so zvolenou spravou.
 * Tlacidlo Push odosle vsetko na server (na vrchu je Remote/Add na pridanie serverov).
 
 Menu Remote/Fetch from stiahne zmeny zo servera.  
-Menu Repository/Visualize All Branch History otvori historiu commitov, medzi ktorymi funguje napriklad rightclick + Reset branch. Najvhodnejsi je Hard, ktory odstrani vsetky aktualne vykonane zmeny vo vsetkych suboroch a zmeni commit na iny. Ostatne zmeny ponechaju, no branch sa presunie na novy commit.  
+Menu Repository/Visualize All Branch History otvori historiu commitov, medzi ktorymi funguje napriklad rightclick + Reset branch. Najvhodnejsi je Hard, ktory odstrani vsetky aktualne vykonane zmeny vo vsetkych suboroch a presunie branch na zvoleny commit. Ostatne sposoby resetu zmeny v suboroch na disku ponechaju, no branch sa aj tak presunie na novy commit.  
 
-Poznamka: Pokial branch presuniete v historii dozadu, k novsim commitom sa uz nedostanete. Jedina zachrana by bola hladat stratene commity cez "git reflog".  
+Poznamka: Pokial branch presunies v historii dozadu, k novsim commitom sa uz nedostanes. Zachranou by tu bolo hladanie stratenych commitov cez "git reflog".  
 
 Pre viac informacii ohladom riesenia specifickejsich problemov bude sluzit stranka **[[Git advanced|Git advanced]]**
 
