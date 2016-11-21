@@ -11,7 +11,7 @@ Prva registracia bude do systemu Trello, pri ktorom si vytvoris prvu "karticku" 
 
 ***
 
-# [Slack](https://hackag.slack.com/):  
+# [Slack](https://hackag.slack.com/)  
 **Popis:** Chat medzi clenmi timu s integraciou sluzieb ako GitHub a Trello = po kazdej zmene notifikacia vo forme spravy.  
 **Ulohy:**  
 1. Pre registraciu nam napis svoj email (napriklad skolsky)  
@@ -50,7 +50,9 @@ Poznamka: Pokial branch presuniete v historii dozadu, k novsim commitom sa uz ne
 **Ulohy:**  
 1. Po precitani nam daj feedback ohladom zrozumitelnosti a nedostatkoch obsahu, bol napisany asi za hodinu bez vacsej kontroly :)  
 2. Priebezne opravuj chyby a dopisuj to, co by mohlo ostatnym chybat  
-3. Ak nevies robit upravy, asi este nie si v GitHub repotari  
+3. Ak nevies robit upravy, asi sa este nenachadzas v GitHub repozitari  
 
-TODO: Rozhodnut sa, v com sa bude programovat, testovat, deployovat a kde bude server.   
+***
+
+## TODO: Rozhodnut sa, v com sa bude programovat, testovat, deployovat a kde bude server.   
 Potrebne navody: Instalacia prostredia, kompilacia, deploy (TravCI).  
