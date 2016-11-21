@@ -1,0 +1,48 @@
+Pre pracu na projekte budes pouzivat nasledujuce sluzby, v ktorych bude kazdy registrovany.
+Prva registracia bude do systemu Trello, pri ktorom si vytvoris prvu "karticku" a nasledne dostanes pristup do ostatnych.
+
+[Trello](https://trello.com/b/AK6R4j4Y/hackag)
+**Popis:** Sluzba pre pracu cez Scrum - iterativnu metodologia Agilneho vyvoja softveru.
+**Ulohy:**
+1. Pre registraciu napis Ruzovi a dostanes registracny link.
+2. Vstupis do nastenky HackAG a pripojis sa do nej ako clen (vpravo Zobrazit nabidku -> Pripojit se k nastence)
+3. Vytvoris pod stlpcom "otevrene ukoly" novu kartu s nazvom Nove ucty.
+4. Do jej popisu napises relevantne informacie podla nasledujucich uloh a tam dostanes aj odpovede.
+
+[Slack](https://hackag.slack.com/):
+**Popis:** Chat medzi clenmi timu s integraciou sluzieb ako GitHub a Trello = po kazdej zmene notifikacia vo forme spravy.
+**Ulohy:**
+1. Pre registraciu nam napis svoj email (napriklad skolsky)
+2. Stiahni si [desktop klienta](https://slack.com/downloads) (je to ale nepovinne, staci aj cez web)
+
+[Git](https://www.google.sk/?q=git+tutorial)
+**Popis:** System na spravu verzii zdrojoveho kodu a inych suborov suvisiacich s vyvojom.
+**Ulohy:**
+1. [Stiahut a nainstalovat](https://git-scm.com/downloads) - musi byt ovladatelny z konzoly, volitelne su lubovolne graficke rozhrania. V tejto distribucii je automaticky pribaleny Git GUI. Instalacia sa pyta na dost vela otazok, ale asi tam nie je nic dolezite, co by bolo potrebne zmenit.
+2. Kazdy by mal ovladat zaklady, teda ako vytvorit lokalny repozitar (git init), namapovat vzdialeny repozitar (git remote add), stiahnut vzdialeny repozitar (git pull) alternativa: (git fetch + git reset --hard), pridat subory medzi pripravene na commit (git add), spravit novy commit (git commit -m) a odoslat subory na server (git push).
+3. Tieto prikazy nie je nutne ovladat naspamat, kedze pomocou Git GUI staci klikat: klik pravym tlacidlom mysi do Git repozitara vo Windows Prieskumnikovi, Git GUI; vlavo hore su subory, ktore Git nesleduje, vlavo dole subory, ktore su pridane na commit.
+Tlacidlo Rescan obnovi zoznam suborov (potrebny po kazdej zmene na disku)
+Tlacidlo Stage Changed vsetky nesledovane subory pripravi na commit.
+Tlacidlo Commit spravi novy commit so zvolenou spravou.
+Tlacidlo Push odosle vsetko na server (na vrchu je Remote/Add na pridanie serverov).
+
+Menu Remote/Fetch from stiahne zmeny zo servera.
+Menu Repository/Visualize All Branch History otvori historiu commitov, medzi ktorymi funguje napriklad rightclick + Reset branch. Najvhodnejsi je Hard, ktory odstrani vsetky aktualne vykonane zmeny vo vsetkych suboroch a zmeni commit na iny. Ostatne zmeny ponechaju, no branch sa presunie na novy commit.
+
+Poznamka: Pokial branch presuniete v historii dozadu, k novsim commitom sa uz nedostanete. Jedina zachrana by bola hladat stratene commity cez "git reflog".
+
+[GitHub](https://github.com/scscgit/ag/)
+**Popis:** Online Git repozitar pre spolupracu na zdrojovom kode.
+**Ulohy:**
+1. Pre pridanie do spolocneho repozitara nam napis meno svojho GitHub uctu (registracia ak ho nemas)
+2. Na stranke repozitara je vpravo zelene tlacidlo Clone or download
+
+Wiki na GitHube - aktualne otvorena stranka
+**Popis:** Vzdy, ked bude niekto chciet s timom zdielat viac informacii (nieco, na co nestaci sprava v chate), alebo sa bude spolupracovat na nejakom texte / navode, moze sa vytvorit nova stranka a odkaz na nu sa prida do stranky Home spolu s popisom - bude tam mapa celej wiki.
+**Ulohy:**
+1. Po precitani nam daj feedback ohladom zrozumitelnosti a nedostatkoch obsahu, bol napisany asi za hodinu bez vacsej kontroly :)
+2. Priebezne opravuj chyby a dopisuj to, co by mohlo ostatnym chybat
+3. Ak nevies robit upravy, asi este nie si v GitHub repozitari
+
+TODO: Rozhodnut sa, v com sa bude programovat, testovat, deployovat a kde bude server.
+Potrebne navody: Instalacia prostredia, kompilacia, deploy (TravisCI).
