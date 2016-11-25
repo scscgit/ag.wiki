@@ -1,4 +1,4 @@
-Pre pracu na projekte budes pouzivat nasledujuce sluzby, v ktorych bude kazdy registrovany.
+Pre pracu na projekte budes pouzivat nasledujuce sluzby, v ktorych bude kazdy registrovany. Kazdy nazov je link na nasu stranku.
 Prva registracia bude do systemu Trello, pri ktorom si vytvoris prvu "karticku" a nasledne dostanes pristup do ostatnych.
 
 # [Trello](https://trello.com/b/AK6R4j4Y/hackag)  
@@ -8,6 +8,15 @@ Prva registracia bude do systemu Trello, pri ktorom si vytvoris prvu "karticku" 
 2. Vstupis do nastenky HackAG a pripojis sa do nej ako clen (vpravo Zobrazit nabidku -> Pripojit se k nastence)  
 3. Vytvoris pod stlpcom "otevrene ukoly" novu kartu s nazvom Nove ucty.  
 4. Do jej popisu napises relevantne informacie podla nasledujucich uloh a tam dostanes aj odpovede.  
+
+***
+
+# [Coggle.it - Mind Map](https://coggle.it/diagram/WDcE2Twwb1cGkCIv)
+**Popis:** Sluzba pre pracu cez Scrum - iterativnu metodologia Agilneho vyvoja softveru.  
+**Ulohy:**  
+1. Pre pozvanku na upravu napis svoj email (napriklad skolsky)  
+2. Rozsiruj mapu, pridavaj kategorie, pridavaj temy (hrubym textom)  
+3. Hlasuj v spolocnom chate o najlepsi - mozno bude Doodle
 
 ***
 
