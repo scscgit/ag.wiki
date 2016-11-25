@@ -1,5 +1,5 @@
 Pre pracu na projekte budes pouzivat nasledujuce sluzby, v ktorych bude kazdy registrovany. Kazdy nazov je link na nasu stranku.
-Prva registracia bude do systemu Trello, pri ktorom si vytvoris prvu "karticku" a nasledne dostanes pristup do ostatnych.
+Prva registracia bude do systemu Trello, pri ktorom si vytvoris prvu "karticku" a nasledne dostanes pristup do ostatnych systemov.
 
 # [Trello](https://trello.com/b/AK6R4j4Y/hackag)  
 **Popis:** Sluzba pre pracu cez Scrum - iterativnu metodologia Agilneho vyvoja softveru.  
