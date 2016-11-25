@@ -48,12 +48,13 @@ Pre viac informacii ohladom riesenia specifickejsich problemov bude sluzit stran
 
 ***
 
-# [GitLab - Online na Hackathon](http://hackathon.x-42.sk:8085/ag/ag)  
+# [GitLab - Online repo pre Hackathon](http://hackathon.x-42.sk:8085/ag/ag)  
 **Popis:** Online Git repozitar pre spolupracu na zdrojovom kode.  
 **Ulohy:**  
 1. Registracia  
 2. Pridanie sa do nasej skupiny v ramci repozitara - napis svoje pouzivatelske meno  
 3. Pridanie public ssh kluca (lokalne vygenerovanie cez ssh-keygen prikaz) do uctu  
+4. Lokalne stiahnutie repozitara podla uvodnej obrazovky, kde su na to prikazy  
 
 ***
 
