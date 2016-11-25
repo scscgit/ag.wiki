@@ -12,9 +12,9 @@ Prva registracia bude do systemu Trello, pri ktorom si vytvoris prvu "karticku" 
 ***
 
 # [Coggle.it - Mind Map](https://coggle.it/diagram/WDcE2Twwb1cGkCIv)
-**Popis:** Mapa na hladanie najlepsej temy  
+**Popis:** Mapa na hladanie najlepsej temy, mozno tento system pocas hackathonu pouzijeme aj na nieco dalsie  
 **Ulohy:**  
-1. Pre pozvanku na upravu napis svoj email (napriklad skolsky)  
+1. Pre pozvanku na moznost zmien v zdielanom dokumente napis svoj email (napriklad skolsky)  
 2. Rozsiruj mapu, pridavaj kategorie, pridavaj temy (hrubym textom)  
 3. Hlasuj v spolocnom chate o najlepsi - mozno bude Doodle
 
@@ -59,11 +59,11 @@ Pre viac informacii ohladom riesenia specifickejsich problemov bude sluzit stran
 ***
 
 # Wiki na GitHube - aktualne otvorena stranka  
-**Popis:** Vzdy, ked bude niekto chciet s timom zdielat viac informacii (nieco, na co nestaci sprava v chate), alebo sa bude spolupracovat na nejakom texte / navode, moze sa vytvorit nova stranka a odkaz na nu sa prida do stranky Home spolu s popisom - bude tam mapa celej wiki.  
+**Popis:** Vzdy, ked bude niekto chciet s timom zdielat viac informacii (nieco, na co nestaci sprava v chate), alebo sa bude spolupracovat na nejakom texte / navode, moze sa vytvorit nova wiki stranka a odkaz na nu sa prida do stranky Home spolu s popisom - bude tam mapa celej wiki. Nie su ziadne striktne pravidla, proste kto chce moze spravit novu stranku.  
 **Ulohy:**  
 1. Po precitani nam daj feedback ohladom zrozumitelnosti a nedostatkoch obsahu, bol napisany asi za hodinu bez vacsej kontroly :)  
 2. Priebezne opravuj chyby a dopisuj to, co by mohlo ostatnym chybat  
-3. Ak nevies robit upravy, asi sa este nenachadzas v GitHub repozitari  
+3. Ak nevies robit upravy, asi sa este nenachadzas v GitHub repozitari a teda (sprav si github ucet) nam napis meno uctu  
 
 ***
 
