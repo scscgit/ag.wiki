@@ -48,12 +48,12 @@ Pre viac informacii ohladom riesenia specifickejsich problemov bude sluzit stran
 
 ***
 
-# [GitLab - Online repozitar - Link zatial nemam, takze este len registracia](http://hackathon.x-42.sk)  
+# [GitLab - Online na Hackathon](http://hackathon.x-42.sk:8085/scsc/ag)  
 **Popis:** Online Git repozitar pre spolupracu na zdrojovom kode.  
 **Ulohy:**  
 1. Registracia  
-2. Pridanie sa do nasho repozitara  
-3. Pridanie public ssh kluca (lokalne vygenerovanie cez ssh-keygen prikaz) do online repozitara
+2. Pridanie sa do nasej skupiny v ramci repozitara - napis svoje pouzivatelske meno
+3. Pridanie public ssh kluca (lokalne vygenerovanie cez ssh-keygen prikaz) do uctu
 
 ***
 
