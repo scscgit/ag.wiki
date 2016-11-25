@@ -48,7 +48,7 @@ Pre viac informacii ohladom riesenia specifickejsich problemov bude sluzit stran
 
 ***
 
-# [GitLab - Online na Hackathon](http://hackathon.x-42.sk:8085/scsc/ag)  
+# [GitLab - Online na Hackathon](http://hackathon.x-42.sk:8085/ag/ag)  
 **Popis:** Online Git repozitar pre spolupracu na zdrojovom kode.  
 **Ulohy:**  
 1. Registracia  
