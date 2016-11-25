@@ -12,7 +12,7 @@ Prva registracia bude do systemu Trello, pri ktorom si vytvoris prvu "karticku" 
 ***
 
 # [Coggle.it - Mind Map](https://coggle.it/diagram/WDcE2Twwb1cGkCIv)
-**Popis:** Sluzba pre pracu cez Scrum - iterativnu metodologia Agilneho vyvoja softveru.  
+**Popis:** Mapa na hladanie najlepsej temy  
 **Ulohy:**  
 1. Pre pozvanku na upravu napis svoj email (napriklad skolsky)  
 2. Rozsiruj mapu, pridavaj kategorie, pridavaj temy (hrubym textom)  
