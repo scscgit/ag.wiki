@@ -48,7 +48,7 @@ Pre viac informacii ohladom riesenia specifickejsich problemov bude sluzit stran
 
 ***
 
-# [GitLab - Online repozitar - Link zatial nemam, takze este len registracia](hackathon.x-42.sk)  
+# [GitLab - Online repozitar - Link zatial nemam, takze este len registracia](http://hackathon.x-42.sk)  
 **Popis:** Online Git repozitar pre spolupracu na zdrojovom kode.  
 **Ulohy:**  
 1. Registracia  
