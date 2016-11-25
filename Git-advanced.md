@@ -16,7 +16,7 @@ V konzole zadat `git config --global mergetool.meld.path "/c/Program Files (x86)
 vykonat spojenie s druhou, `git merge b` (nastal konflikt)  
 spustit mergetool: `git mergetool`  
 Cez GUI **meld** porozdelovat konflikty  
-pre default správu bez dalsich argumentov `git commit` a zatvorit okno so spravou (pripadne ju prepisat)  
-zmazat docasne subory meldu: `git add .` na najdenie vsetkych suborov a nasledne `git reset --hard`  
+pre default správu bez dalsich argumentov `git commit` a zatvorit/prepisat okno so spravou  
+zmazat docasne subory meldu: `git add .` najde vsetky subory, nasledne `git reset --hard`  
 
 Velmi sa mi to riesenie nepaci, ale asi bude fungovat...
